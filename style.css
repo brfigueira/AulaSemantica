@@ -1,0 +1,17 @@
+header {
+    width: 500px;
+    height: 150px;
+    background: blue;
+    margin-bottom: 8px;  
+    justify-content: space-;
+}
+
+header h1 {
+    text-align: center;
+}
+
+main {
+    width: 500px;
+    height: 150px;
+    border: solid black;
+}
